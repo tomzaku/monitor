@@ -12,10 +12,28 @@
     "category": "Đất",
     "image": "https://cdn.chotot.com/Tv08iPPHMUo-7PAEWsRqMEAW6NRIfw6qdbnnevpSvow/preset:listing/plain/f07e9186b1cfaff3b0756d2da6cd828d-3017574919090893260.jpg",
     "url": "https://www.nhatot.com/136701837.htm",
-    "date": "19 giờ trước",
+    "date": "hôm qua",
     "postedAt": 1798614947104,
     "lat": 16.009445,
     "lng": 108.24255
+  },
+  {
+    "id": 181146616,
+    "title": "Mình chính chủ cần bán đất đường Đầm Sen 10 , Phường Hòa Quý",
+    "price": 4150000000,
+    "priceString": "4,15 tỷ",
+    "pricePerSqm": 41.5,
+    "size": 100,
+    "district": "Quận Ngũ Hành Sơn",
+    "ward": "Phường Hoà Quý",
+    "street": "Đường Đầm Sen 10",
+    "category": "Đất",
+    "image": "https://cdn.chotot.com/SwAWDHtQ5OdQwJPQxUuxzQxK_rwP_1waR4mnGDlxxE0/preset:listing/plain/08deb2cba32f61c9339a2c2d7339ea39-3017728092295815926.jpg",
+    "url": "https://www.nhatot.com/136722335.htm",
+    "date": "1 giờ trước",
+    "postedAt": 1798706212340,
+    "lat": 15.982958,
+    "lng": 108.23342
   },
   {
     "id": 180741385,
@@ -48,7 +66,7 @@
     "category": "Đất",
     "image": "https://cdn.chotot.com/3IbnDFq_2cVD7UN6tU-hveFgbfmcBWk2TDcz8e7YZPg/preset:listing/plain/fec4937ab08e246564588ffcd5e7041a-3017403919574874938.jpg",
     "url": "https://www.nhatot.com/136677111.htm",
-    "date": "hôm qua",
+    "date": "2 ngày trước",
     "postedAt": 1798513087167,
     "lat": 16.009445,
     "lng": 108.24255
@@ -164,24 +182,6 @@
     "lng": 108.250885
   },
   {
-    "id": 180477950,
-    "title": "Bán đất đường Đồng Sỹ Nguyên, khu Đầm Sen, Ngũ Hành Sơn - 100m² - Gần",
-    "price": 4250000000,
-    "priceString": "4,25 tỷ",
-    "pricePerSqm": 42.5,
-    "size": 100,
-    "district": "Quận Ngũ Hành Sơn",
-    "ward": "Phường Hoà Quý",
-    "street": "Đồng Sỹ Nguyên",
-    "category": "Đất",
-    "image": "https://cdn.chotot.com/McB0sHtt_RGgwLwqlZoOd27G2DLjb1pA2U6LU-NKKwc/preset:listing/plain/6032b4ebdd6eaa3e472a67336404eed2-3013369582535785072.jpg",
-    "url": "https://www.nhatot.com/136146459.htm",
-    "date": "4 tuần trước",
-    "postedAt": 1796272744776,
-    "lat": 15.982958,
-    "lng": 108.23342
-  },
-  {
     "id": 180546880,
     "title": "BÁN ĐẤT NAM HÒA XUÂN, ĐÀ NẴNG – 100M² KẸP VỆT CÂY XANH, ĐƯỜNG 7.5M ĐẦM SEN 15 (GIÁ 5.750 Tỷ)",
     "price": 5750000000,
@@ -216,25 +216,5 @@
     "postedAt": 1798024769033,
     "lat": 15.982958,
     "lng": 108.23342
-  },
-  {
-    "id": 180481579,
-    "title": "bán căn nhà được thiết kế cực kỳ đẹp tại Đà Nẵng",
-    "price": 11500000000,
-    "priceString": "11,5 tỷ",
-    "pricePerSqm": 115,
-    "size": 100,
-    "district": "Quận Ngũ Hành Sơn",
-    "ward": "Phường Hoà Quý",
-    "street": "Đường Đầm Sen",
-    "category": "Nhà ở",
-    "floors": 3,
-    "rooms": 3,
-    "image": "https://cdn.chotot.com/U1FRnEAjD2OVryepDeTOxy2Ky3Kc7tBGUDRFnGkS2SE/preset:listing/plain/94addc2952fad437a04c27b134a5d2b3-3013381809461896640.jpg",
-    "url": "https://www.nhatot.com/136149812.htm",
-    "date": "2 tuần trước",
-    "postedAt": 1797312133903,
-    "lat": 15.99914,
-    "lng": 108.250885
   }
 ]
